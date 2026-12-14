@@ -1,0 +1,4 @@
+cryptography>=48        # signatures; ML-DSA-65 (verify_pq.py) needs 48 or newer
+rfc3161ng               # RFC 3161 timestamp tokens
+pyasn1-modules          # used by rfc3161ng
+opentimestamps-client   # Bitcoin anchor (OpenTimestamps)
